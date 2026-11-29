@@ -54,3 +54,59 @@ File: `tracks/forward_deployed_engineer/forward_deployed_engineer.typ`. It compi
   - Traversal preferred: Kubernetes (0/5 → 1/5).
   - Baseten preferred: Kubernetes (2/12 → 3/12).
   - Tennr preferred: workflow automation (0/6 → 1/6).
+
+# Round 3 — confirmed experience
+
+The candidate confirmed five things the resume had left out: customer demos and calls with client stakeholders, requirements gathering, POCs and prototypes, production support (on-call and root cause analysis), and Salesforce/HubSpot API, webhook and n8n/Zapier/Make integrations. Only `forward_deployed_engineer.typ` was edited. No project or Projects section was added, and no new numbers were introduced.
+
+## Edits
+- **Summary (2 lines):** now reads "...3+ years of customer-facing delivery and communication, building and deploying production LLM applications, AI agents, multi-agent systems, API integrations, and POCs."
+- **Skills:**
+  - The Customer Delivery line is now: technical demos, discovery, requirements gathering, proofs of concept (POCs), prototypes, API integrations, webhooks, customer onboarding, workflow automation, production support, on-call, root cause analysis.
+  - "Data & Frontend" was renamed "Data Systems & Frontend".
+- **Sperse:**
+  - New bullet: "Joined customer calls to run technical demos and onboarding, gathering requirements from stakeholders, and delivering integrations end to end with Salesforce and HubSpot APIs, webhooks, n8n, Zapier, and Make."
+  - New bullet: "Owned production support and on-call, debugging customer issues through traces and logs with root cause analysis."
+  - The MCP bullet's "built test-first" now reads "built with test-first unit testing".
+- **Qualitest:**
+  - New bullet: "Partnered with client stakeholders on discovery and requirements gathering, ran technical demos, built POCs and prototypes for solution design, and provided production support with root cause analysis."
+  - The storage bullet now opens "Designed the technical architecture of..." (same fact).
+- **Trimmed to stay on one page:**
+  - Dropped the Sperse typed-dispatcher/refactor bullet (500+/60+/90%), the least customer-facing bullet.
+  - Dropped the Qualitest CI/CD bullet. Jenkins and CI/CD stay in the skills, and "end to end" moved to the integrations bullet.
+  - Shortened the Step Functions bullet to 1 line. It keeps 100K+ but no longer mentions error recovery.
+- **Checks:** 1 US-letter page. The last text line sits at y = 755 pt and the margin begins at 756 pt, so no empty lines are left at the bottom. Every bullet is 2 lines or fewer, the source has no non-ASCII characters, and both titles are still "Software Engineer".
+
+## Re-score (judge's required lists, exact-phrase rule)
+
+| Posting | Round 2 | Round 3 | Newly matched |
+|---|---:|---:|---|
+| Databricks (17) | 13/17 = 76% | 14/17 = 82% | testing ("unit testing") |
+| Eliza (10) | 8/10 = 80% | 9/10 = 90% | client interaction ("client stakeholders", demos) |
+| Traversal (14) | 11/14 = 79% | 12/14 = 86% | data systems |
+| Ramp (5) | 4/5 = 80% | 4/5 = 80% | nothing new in the required list. In the responsibilities, end-to-end delivery is now matched. |
+| Tennr (11) | 5/11 = 45% | 7/11 = 64% | solution design, technical architecture |
+| Baseten (10) | 6/10 = 60% | 8/10 = 80% | root-cause, on-call |
+| **Average** | **70%** | **80%** | |
+
+**Still missing, and not claimed:**
+- Databricks: data structures, algorithms, MLOps
+- Eliza: ML
+- Traversal: startup, ECS/EKS
+- Ramp: fast-paced
+- Tennr: enterprise customers, executive communication, healthcare, mentoring
+- Baseten: AI inference, training
+
+**Preferred lists:**
+- Baseten now matches incident response only loosely, through on-call (not counted).
+- Tennr preferred still matches only workflow automation. n8n, Zapier and Make are not an exact match for MuleSoft/Workato.
+
+## Combined JD set (n = 39), `fde_r2/cov2.py` regexes
+
+| Tier | Round 2 | Round 3 |
+|---|---:|---:|
+| MUST (21) | 14/21 = 66% | **17/21 = 80%** (adds solutions, communication, own/owned) |
+| SHOULD (16) | 14/16 = 87% | **15/16 = 93%** (adds prototype/POC) |
+
+- MUST still missing: startup/fast-paced, enterprise, product feedback/roadmap, ambiguity.
+- SHOULD still missing: travel/on-site.
