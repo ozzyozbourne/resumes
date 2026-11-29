@@ -46,3 +46,40 @@ The file is `tracks/ai_engineer/ai_engineer.typ`. It compiles to 1 US-letter pag
 Notes on the "before" column. Re-running the judge's script on the old PDF gives Defense Unicorns 88% and Visa 46%. The gap comes from the judge's loose regexes for "diagnose" and "multi-agent workflows", which the judge's manual reading did not count. The "after" figures rest on exact terms: "debug" and "agentic workflows".
 
 Projected verdicts: Unify, Plug and Visa stay ADVANCE. CoreWeave crosses the 70% threshold, so BORDERLINE moves to likely ADVANCE. Defense Unicorns (clearance) and InMobi (RL and research depth) remain experience or eligibility gaps.
+
+# Round 3 — confirmed experience
+
+The candidate confirmed four areas the resume had left out: cross-functional delivery with product, design and business stakeholders; fine-tuning beyond LoRA (RL fine-tuning / RLHF, DSPy); Kafka / event-driven systems, gRPC and Node.js in AI services; and LLM cost and latency optimization (token cost, caching, model selection). No new numbers or metrics were added. Titles, employers, locations and dates are unchanged. The clearance gap stays open.
+
+## Edits to `ai_engineer.typ`
+- **Summary** (still 2 lines): "production large language model (LLM) applications ... shipping AI features end-to-end with cross-functional teams."
+- **Skills:** Applied AI now lists fine-tuning (LoRA), reinforcement learning (RLHF), DSPy, prompt caching, cost optimization and latency. To keep it at 2 lines, multi-agent systems, tool calling and structured outputs were dropped from the line; all three are still in bullets. Languages & APIs gained Node.js and gRPC. Retrieval & Data gained Kafka and event-driven.
+- **Sperse, new bullets** (1 line each):
+  - Partnered cross-functionally with product, design, and business stakeholders to scope and ship customer-facing AI features.
+  - Cut LLM token cost and latency with prompt caching, response caching, and per-task model selection.
+  - Built event-driven AI services with Kafka, gRPC, and Node.js, streaming agent events to backend services.
+- **Sperse, rewording:**
+  - Bullet 1 now reads "an agent harness routes requests" (InMobi's term).
+  - The evals bullet now reads "replay production traffic as prompt and model experiments" (Unify's "experiments").
+  - The editor bullet now ends with "Slack and Microsoft Teams integrations" (the MUST term "integrations").
+- **Pace:** the fine-tuning bullet adds "and ran RL fine-tuning (RLHF) and DSPy prompt optimization."
+- **Trims to stay on 1 page:**
+  - Tool-routing bullet cut to 1 line (dropped "replaced 60+ per-agent REST tools").
+  - RAG bullet cut to 1 line (dropped the REST-example clause and the "retrieval-augmented generation" expansion).
+  - Qualitest storage bullet cut to 1 line (dropped the signed-URL and upload detail; GCS is abbreviated).
+- **Layout check:** 1 US-letter page. The last baseline is at y ≈ 745 pt, which leaves about 1 empty line. Every bullet is 2 lines or fewer, and the source is plain ASCII.
+
+## Required-skill match (judge's lists, `ats/m.py`)
+| Posting | Round 2 | Round 3 | Still missing |
+|---|---|---|---|
+| Unify | 92% | **100%** (12/12) | none |
+| InMobi | 53% | **73%** (11/15) | diffusion, labeling/annotators, ANN, knowledge graph |
+| Plug | 92% | **92%** (11/12) | design notes/runbooks |
+| CoreWeave | 70% | **85%** (17/20); preferred 50% | Bash, Next.js, Glean |
+| Defense Unicorns | 94% | **94%** (15/16) | TS/SCI clearance (cannot be claimed) |
+| Visa | 100% formal / 50% hard-skill | **100% formal / 50% hard-skill** | IT-ops tooling (ServiceNow, Jira, Azure, ITIL, Bash, ...) |
+| **Average** | 84% (formal Visa) / 75% (hard-skill Visa) | **91% (formal Visa) / 82% (hard-skill Visa)** | |
+
+## Combined 28-posting JD set (`research/aie/cov.py`)
+- MUST: 16/20 (80%) → **20/20 (100%)**. Cross-functional, end-to-end, customer(s) and integrations are now matched. "Large language models" is still matched; it moved from the skills line to the summary.
+- SHOULD: 18/21 (86%) → **19/21 (90%)**. Cost is now matched. Distributed systems and Go are still missing.
