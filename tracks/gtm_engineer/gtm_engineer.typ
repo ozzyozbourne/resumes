@@ -9,7 +9,7 @@
 #sk("Data & DevOps", "Snowflake, dbt, Fivetran, reverse ETL, data warehouse, data modeling, PostgreSQL, pgvector, Redis, AWS Lambda, AWS S3, GitHub Actions, Jenkins, Docker, Vercel, OpenTelemetry")
 
 == Professional Experience
-#sperse_job("GTM Engineer")
+#sperse_job(title: "GTM Engineer")
 - Cut CRM workflow onboarding time by 50% by building an LLM agent that turned user-provided Markdown instructions into ready-to-run CRM automation code.
 - Integrated the CRM with *Salesforce* and *HubSpot* custom objects, properties, and lists through OAuth REST APIs and webhooks, handling pagination and rate limits and mapping pipeline stages across both data models.
 - Built data enrichment workflows on *Clay* and *Apollo* APIs with intent signals that fed lead scoring and lead routing, deduplicating CRM records during syncs to enforce data hygiene.

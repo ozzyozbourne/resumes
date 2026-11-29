@@ -9,7 +9,7 @@
 #sk("Cloud, DevOps & Coding Agents", "AWS, Docker, Kubernetes, GitHub Actions, CI/CD, Claude Code, OpenAI Codex")
 
 == Professional Experience
-#sperse_job("AI Engineer")
+#sperse_job(title: "AI Engineer")
 - Built a production multi-agent CRM platform for 10,000+ users with *Python*, *FastAPI*, *LangGraph*, and *Langfuse*, where an agent harness routes requests to 40+ AI agents, with *SQLite* checkpoints for multi-turn state.
 - Built trace-based LLM evals with *OpenTelemetry* that replay production traffic as prompt and model experiments, scoring tool-call accuracy and latency, monitoring unsafe agent behavior, and gating *GitHub Actions* deploys.
 - Partnered cross-functionally with product, design, and business stakeholders to scope and ship customer-facing AI features.

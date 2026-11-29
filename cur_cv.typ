@@ -1,6 +1,7 @@
+#let eml = "khanosaid726@gmail.com"
 #import "comm.typ": *
 
-#show: comm.with(title: "Cover-letter", m: 0.5in)
+#show: comm.with(eml, title: "Cover-letter", m: 0.5in)
 
 Dear Hiring Team,
 

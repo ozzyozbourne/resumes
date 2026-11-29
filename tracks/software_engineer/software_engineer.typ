@@ -15,7 +15,7 @@
 #sk("AI Integration", "LLMs, AI agents, RAG, MCP, FastMCP, LlamaIndex, Claude Code, OpenAI Codex")
 
 == Professional Experience
-#sperse_job("Software Engineer")
+#sperse_job(title: "Software Engineer")
 - Built *Python*, *FastAPI*, and *Node.js* backend services with REST, *GraphQL*, and *gRPC* APIs for a customer-facing multi-tenant CRM serving 10,000+ users, enforcing *JWT* authentication and role-based access control.
 - Built a full-stack web application end to end in *React*, *TypeScript*, and *React Flow* to configure and launch workflow automations, running them on *Temporal* so interrupted runs resume and streaming real-time progress via *Redis*.
 - Refactored 500+ backend operations into a maintainable typed dispatch architecture, replacing 60+ REST API wrappers.
