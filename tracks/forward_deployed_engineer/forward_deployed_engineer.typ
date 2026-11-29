@@ -2,30 +2,27 @@
 #show: track.with("Forward Deployed Engineer")
 
 == Technical Skills
-#sk("Forward Deployed Engineering", "Customer-facing software, API integrations, self-service onboarding, API documentation")
-#sk("Languages & Interfaces", "Python, TypeScript, Java, SQL, REST APIs, FastAPI, FastMCP, Pydantic, Spring Boot")
-#sk("Workflow Automation", "LangGraph, LlamaIndex, React Flow, Temporal, Redis, AWS Step Functions")
-#sk("Deployment & Troubleshooting", "Production troubleshooting, OpenTelemetry, GitHub Actions, Jenkins, CI/CD")
-#sk("Data & AI Coding Tools", "PostgreSQL, pgvector, AWS S3, Claude Code, OpenAI Codex")
+#sk("Forward Deployed Engineering", "Customer integrations, API integrations, AI agent deployment, customer onboarding, debugging, observability")
+#sk("Languages & APIs", "Python, TypeScript, JavaScript, Java, SQL, REST APIs, FastAPI, Pydantic, Spring Boot")
+#sk("LLMs & AI Agents", "Large language models (LLMs), agentic workflows, LangGraph, LangChain, LlamaIndex, RAG, Model Context Protocol (MCP), FastMCP, LLM evals")
+#sk("Workflow & Data", "Temporal, Redis, PostgreSQL, pgvector, React, React Flow")
+#sk("Cloud & Delivery", "AWS (S3, Lambda, Step Functions), Docker, Git, GitHub Actions, Jenkins, CI/CD, OpenTelemetry, Claude Code, OpenAI Codex")
 
 == Professional Experience
-#work("Software Engineer (Customer Integrations)", "Phoenix, AZ", "Sperse", "Feb 2026 - Present")
-- Turned user-provided Markdown workflow specifications into executable CRM automations, cutting workflow onboarding time by 50%.
-- Built a self-service integration assistant that indexed technical documentation with *LlamaIndex*, OpenAI embeddings, and *pgvector* to answer product questions and generate runnable REST API examples.
-- Built reusable Model Context Protocol (MCP) interfaces with *FastMCP*, giving customer workflows access to 160+ existing backend actions with *Pydantic* input validation.
-- Instrumented tool calls with *OpenTelemetry* to diagnose integration failures. Replayed production conversations in *GitHub Actions* to check tool-call accuracy, latency, and unsafe behavior before releases.
-- Delivered a self-service *React Flow* and *TypeScript* editor so users could configure, run, and manage automations without editing orchestration code.
-- Made workflows recoverable with *Temporal* and published live progress through *Redis* so users could see the status of long-running or interrupted jobs.
-- Extended workflow visibility to *Slack* and *Microsoft Teams* so teams could track active runs outside the dashboard.
-- Built *Python* and *FastAPI* orchestration for a CRM serving 10,000+ users, dynamically routing workflow requests to 40+ specialized agents.
-- Propagated *JWT*, tenant, and role context through agent calls and backend requests to enforce tenant-aware access when workflows ran backend actions.
-- Added *SQLite* checkpoints for multi-turn session state so users could continue a CRM conversation across follow-up requests.
-- Refactored 500+ backend operations into typed dispatchers, replacing 60+ individually exposed REST tools with reusable interfaces.
-- Used *Claude Code* as a coding agent. Built a Bitbucket MCP integration for *OpenAI Codex* that triaged #box[25–30] pull requests per week, saving reviewers several hours of manual work.
+#work("Software Engineer (AI Agent Deployment & Integrations)", "Phoenix, AZ", "Sperse", "Feb 2026 - Present")
+- Built and deployed a multi-tenant *Python*, *FastAPI*, and *LangGraph* AI agent platform for a CRM serving 10,000+ users, routing requests across 40+ specialized agents.
+- Cut onboarding time by 50% with an LLM workflow-generation agent that translates user-written Markdown workflow requirements into ready-to-run CRM workflow code.
+- Integrated AI agents with 160+ actions on a multi-tenant *.NET* backend through a reusable *MCP* server built with *FastMCP* to automate CRM workflows, using *Pydantic* validation and *OpenTelemetry* tracing to diagnose failed calls.
+- Gated AI agent deployments with trace-based LLM evals in *GitHub Actions* CI/CD, replaying production conversations across prompt and model versions to flag latency, tool-call accuracy, and safety issues.
+- Built a customer-facing *LlamaIndex* RAG assistant over technical documentation with OpenAI embeddings and *pgvector* that guided users through CRM workflows and generated ready-to-run *REST API* examples.
+- Secured agent requests with tenant-aware access control, propagating *JWT*, tenant, and role context through every agent and backend call, and screened inputs for prompt injection with regex checks and *Lakera Guard*.
+- Shipped a self-service *React Flow* and *TypeScript* platform where users create, run, and manage agentic workflows without editing orchestration code, using *Temporal* for durable, resumable execution.
+- Streamed live workflow progress through *Redis* and integrated run monitoring with *Slack* and *Microsoft Teams*.
+- Refactored 500+ backend operations into typed dispatchers that replaced 60+ per-agent REST tools, and added dynamic tool routing that improved tool-selection accuracy by 90%.
+- Automated PR triage with an agentic code review pipeline pairing *OpenAI Codex* with a custom Bitbucket MCP server, covering #box[25–30] pull requests per week and saving reviewers several hours of manual work.
 
-#work("Software Engineer (Platform Integrations)", "Noida, India", "Qualitest", "Feb 2021 - Dec 2023")
-- Delivered a shared *Java* and *Spring Boot* service backed by *PostgreSQL* and *Redis* for uploads, downloads, and deletions across *AWS S3*, *Google Cloud Storage*, and *MinIO*. Used expiring signed URLs to give callers time-limited access.
-- Orchestrated long-running jobs with *AWS Step Functions*, reducing *Lambda* timeouts and improving recovery across 100K+ weekly executions.
-- Built *Jenkins* and *GitHub Actions* CI/CD pipelines to make deployment repeatable and reduce manual release steps.
-- Improved reporting response times with *PostgreSQL* window functions, indexes, and materialized views.
-- Delivered interactive *React* reporting views that let business stakeholders explore the optimized query results.
+#work("Software Engineer (Cloud Platform Integrations)", "Noida, India", "Qualitest", "Feb 2021 - Dec 2023")
+- Designed a cloud-agnostic *Java* and *Spring Boot* storage service, backed by *PostgreSQL* and *Redis*, that handled uploads, downloads, and deletions across *AWS S3*, *Google Cloud Storage*, and *MinIO* via expiring signed URLs.
+- Orchestrated long-running jobs with *AWS Step Functions*, reducing *AWS Lambda* timeouts and improving error recovery across 100K+ weekly executions.
+- Built end-to-end CI/CD pipelines with *Jenkins* and *GitHub Actions*, reducing manual deployment steps.
+- Reduced query latency and improved scalability by optimizing *PostgreSQL* with window functions, materialized views, and indexes, then exposed the results in interactive *React* views for business stakeholders.
