@@ -39,3 +39,36 @@ All of the judge's earlier matches still hit. I checked GTM Engineering, workflo
 
 ## Honest ceiling
 These edits fix credibility (the titles) and the recruiter scan, but they move ATS match only about 5 points. That is in line with the judge's estimate. The remaining required misses are GTM-stack tools and functions the candidate has not used: Salesforce, HubSpot administration, Clay, enrichment providers, n8n/Zapier/Make, webhooks, RevOps, lead scoring/routing, outbound, and warehouse/dbt. Wording cannot truthfully close them, so a realistic required match stays in the mid-50s until the candidate has real experience with them, for example a labelled portfolio project or a CRM certification. Perplexity MTS Growth and Braintrust remain the most winnable, because they accept a general SWE background.
+
+## Round 3 — confirmed experience
+
+The candidate confirmed hands-on experience at Sperse with Salesforce and HubSpot (CRM use and API integration), Clay, Apollo and data-enrichment APIs, n8n, Zapier, Make and webhook-based integrations, and lead scoring, lead routing, outbound sequences and RevOps pipeline metrics. No new numbers were added.
+
+### Edits
+- **Summary** (2 lines): now names *Salesforce*, *HubSpot* and *Clay* integrations. Dropped "used in go-to-market (GTM) work" to keep it at 2 lines. "go-to-market (GTM)" now appears in Skills.
+- **Skills:** a new "GTM Engineering" line lists Salesforce, HubSpot, Clay, Apollo, data enrichment, lead scoring, lead routing, outbound sequences, RevOps, pipeline metrics and go-to-market (GTM). The "Automation & Integrations" line now starts with n8n, Zapier, Make and webhooks. "RAG" became "RAG over product documentation", which keeps the documentation fact after its bullet was cut.
+- **Three new Sperse bullets**, placed right after the onboarding bullet:
+  1. Salesforce/HubSpot integration through REST APIs and webhooks, mapping contact and deal properties and pipeline stages across both data models.
+  2. Clay/Apollo enrichment workflows feeding lead scoring and lead routing to sales reps.
+  3. n8n/Zapier/Make outbound sequences and GTM workflows via webhooks, driving pipeline generation and reporting pipeline and revenue metrics for RevOps.
+- **Temporal bullet:** "durable, resumable" became "durable ... with error recovery". This keeps Sierra's "error recovery" keyword after the Step Functions bullet was cut.
+- **Cut to make room:** the RAG doc-assistant bullet, the Codex/Bitbucket PR-triage bullet, the Qualitest Step Functions bullet and the Qualitest S3/GCS/MinIO file-service bullet. AWS Step Functions, AWS S3, LlamaIndex, pgvector, Codex and internal tools remain in Skills.
+- **Unchanged:** titles ("Software Engineer" x2), employers, locations, dates, layout.typ and comm.typ. The PDF is 1 page, filled to the bottom margin (last line at y=755pt of 756pt, 0 empty lines). Every bullet is 2 lines or fewer, and the source is ASCII only.
+
+### Re-score (judge's required lists, whole-word match on pdftotext)
+
+| Posting | Round 2 | Round 3 | New hits | Still missing |
+|---|---|---|---|---|
+| Baseten (14) | 57% | 13 = 93% | RevOps, Clay, Salesforce, n8n/Zapier/Make, webhooks | Vercel |
+| Sierra (26) | 54% | 20 = 77% | Salesforce, HubSpot, Clay, enrichment (Apollo), leads, scoring/routing | async, DB schema, incidents/logs, Outreach, warehouse, Fivetran/reverse ETL |
+| Perplexity MTS (19) | 58% | 13 = 68% | webhooks, data models | warehouse, Snowflake, dbt, A/B, Next.js, Eppo |
+| LlamaIndex (23) | 61% | 18 = 78% | HubSpot, properties, webhooks, Clay/Apollo (B2B SaaS and documentation kept) | custom objects, lists, pagination, rate limits, auth |
+| Braintrust (18) | 44% | 11 = 61% | enrichment, pipeline stages, revenue metrics | forecasting, territories, ABM, dbt, data modeling, warehouse, product usage data |
+| Pigment (17) | 47% | 13 = 76% | sales/outbound, n8n, Clay, Salesforce, pipeline generation | human-in-the-loop, experiments, ROI, copilots |
+| **Average** | **53.5%** | **75.5%** | | |
+
+**Combined JD set (n=14).**
+- **MUST:** 26 of 29 terms (90%), up from about 16 of 29 (55%). Still missing: signals/intent data, data hygiene/dedupe, and "GTM stack/tech stack".
+- **SHOULD:** 7 of 15 (47%): Apollo, n8n, Zapier, Make, sequencing, internal tools and Claude Code.
+
+**The 80% target was not reached** (75.5%). The remaining required misses are warehouse/dbt/Snowflake, A/B experiments, Next.js/Vercel, forecasting/territories/ABM, pagination/rate limits/auth and HubSpot custom objects/lists. None of them is in the confirmed facts, so they were not added. If the candidate confirms a few of them (for example HubSpot custom objects and lists, API pagination and rate limits, or data dedupe/hygiene during CRM syncs), they would add roughly 3 to 5 points.
