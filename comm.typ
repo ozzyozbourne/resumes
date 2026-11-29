@@ -51,7 +51,7 @@
   body
 }
 #let work(title, loc, company, dts) = { cell_2x2(strong(title), loc, company, emph(dts)) }
-#let sperse_job = work("Software Engineer", "Phoenix, AZ", "Sperse", "Feb 2026 - Present")
+#let sperse_job(title) = work(title, "Phoenix, AZ", "Sperse", "Feb 2026 - Present")
 #let qualitest_job = work("Software Engineer", "Noida, India", "Qualitest", "Feb 2021 - Dec 2023")
 #let project(name, tech, url) = { cell_1x1( [*#name* | #emph(tech)], c(url, lt: "https://") )}
 #let cv_ending() = { [\ \ Sincerely, \ Osaid Khan] }

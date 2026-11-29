@@ -9,7 +9,7 @@
 #sk("Cloud & Delivery", "AWS (EC2, S3, Lambda, Step Functions, API Gateway, CloudWatch), AWS ECS, Amazon EKS, GCP (Cloud Storage), Docker, Kubernetes, Git, GitHub Actions, Jenkins, CI/CD, OpenTelemetry")
 
 == Professional Experience
-#sperse_job
+#sperse_job("Forward Deployed Engineer")
 - Built and deployed a production multi-agent system for a multi-tenant SaaS CRM serving 10,000+ users, using *Python*, *FastAPI*, and *LangGraph* to route requests across 40+ specialized agents deployed on *AWS ECS* and *Amazon EKS*.
 - Joined enterprise customer calls for technical demos and onboarding, gathering stakeholder requirements and delivering integrations end to end with *Salesforce*, *HubSpot*, webhooks, *n8n*, *Zapier*, *Make*, *MuleSoft*, and *Workato*.
 - Thrived in ambiguity at a fast-paced startup, owning work end to end, presenting to executive stakeholders, mentoring other engineers, and relaying enterprise customer product feedback to influence the product roadmap.
