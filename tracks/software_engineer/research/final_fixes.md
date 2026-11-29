@@ -71,3 +71,29 @@ The 90% average target is not reached. The remaining required misses are design 
 - MUST (16 rows): 14.5/16 = **91%** (R2 about 84%). New hits: exact "ownership", system design stated outright. Remaining: communication (soft, not keyword-able), collaboration (0.5 via stakeholders and code reviews).
 - SHOULD (25 rows): 22/25 = **88%** (R2 about 78%). New hits: Kafka / queues / event-driven, distributed systems (full), technical design docs, on-call. Remaining: third-party integrations, Ruby/Rails, experimentation / A-B.
 - NICHE terms now covered: microservices, unit/integration tests, GraphQL, Node.js, gRPC, mentorship.
+
+## Round 4 — confirmed experience
+
+Date: 2026-11-29. The candidate confirmed: customer-facing work (customer demos and calls at Sperse, client stakeholders at Qualitest); communication and cross-team collaboration; object-oriented design and design patterns (Java / Spring Boot at Qualitest); multithreading and concurrency; large-scale data processing; third-party integrations (Salesforce and HubSpot APIs, webhooks); React Native mobile development; Ruby on Rails; A/B experimentation. No new numbers or metrics. Titles ("Software Engineer" x2), employers, locations and dates unchanged. No projects section. Still exactly 1 US-letter page, full (last baseline y=755.6 of 792, same as R3), ASCII only, every bullet 2 lines or fewer, no en dashes.
+
+### Changes
+- Skills (now 11 rows): new "Software Design" row (object-oriented design, design patterns, multithreading, concurrency, large-scale data processing); new "Integrations & Mobile" row (third-party integrations (Salesforce, HubSpot, webhooks), React Native, mobile, Ruby on Rails); "A/B testing" appended to Testing & Observability; Engineering Practices now leads with "Communication, collaboration" (dropped "mentoring" and "design docs", both still in bullets as "mentored" and "system design docs").
+- Sperse: bullet 1 CRM is now "customer-facing multi-tenant CRM" (replaces "across customer accounts"). New 2-line bullet: "Built third-party integrations with Salesforce and HubSpot APIs and webhooks, React Native mobile and Ruby on Rails features, and A/B experiments; led customer demos and calls."
+- Qualitest: messaging bullet is now "event-driven, multithreaded Java and Spring Boot microservices ... with concurrency control"; storage bullet now "using object-oriented design and design patterns, putting AWS S3, GCS, and MinIO behind one signed-URL interface backed by PostgreSQL and Redis"; reporting bullet "over large datasets ... for client stakeholders".
+- Trimmed for space: FastMCP, workflow-generation agent, code review pipeline and Step Functions bullets each cut to 1 line (dropped "multi-tenant" from the FastMCP bullet, "saving reviewers several hours", "long-running", "reliability and error recovery"); messaging and reporting bullets shortened from 3 lines to 2.
+
+### Re-score (judge's own lists, denominators and half-credit rules)
+
+| # | Posting | Req R3 | Req R4 | All R3 | All R4 | What moved |
+|---|---|---|---|---|---|---|
+| 1 | Amazon SDE II | 62.5% | 100% (8/8) | 57% | 77% (11.5/15) | +design patterns, +OOD, +multi-threaded. Still missing (pref): SDLC, coding standards, source control |
+| 2 | Stripe Radar | 100% | 100% (3/3) | 77% | 85% (11/13) | +customers (demos, customer-facing). Missing: developer platforms, UI (0.5) |
+| 3 | Rippling SE II | 100% | 100% (3/3) | 71% | 71% (5/7) | unchanged (data modeling, event modeling 0.5, perf optimization 0.5) |
+| 4 | Robinhood Backend | 83% | 100% (6/6) | 82% | 91% (10/11) | +large-scale datasets. Missing: fintech |
+| 5 | Samsara SE II | 100% | 100% (10/10) | 83% | 87% (20/23) | +React Native, literal "customer-facing". Missing: prompt engineering, conversational, MySQL |
+| 6 | Robinhood Full Stack | 62.5% | 100% (4/4) | 58% | 83% (5/6) | +customer-facing, +mobile/React Native. Missing: Scala |
+| | **Average** | **84.7%** | **100%** | **71.3%** | **82.3%** | |
+
+### Combined JD set (44 postings)
+- MUST (16 rows): 16/16 = **100%** (R3 91%). New hits: communication, collaboration.
+- SHOULD (25 rows): 25/25 = **100%** (R3 88%). New hits: third-party integrations, Ruby/Rails, experimentation / A/B testing.
