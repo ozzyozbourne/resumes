@@ -1,5 +1,5 @@
 #import "../../comm.typ": *
-#show: track.with("Forward Deployed Engineer", summary: [Forward Deployed Engineer profile: full-stack software engineer with 3+ years of customer-facing delivery and communication with enterprise customers, building production LLM applications, AI agents, multi-agent systems, and API integrations.])
+#show: track.with("Forward Deployed Engineer", summary: [Forward Deployed Engineer with 3+ years of customer-facing delivery and communication with enterprise customers, building production LLM applications, AI agents, multi-agent systems, and API integrations.])
 
 == Technical Skills
 #sk("Customer Delivery", "Technical demos, requirements gathering, proofs of concept (POCs), executive communication, mentoring, on-call, debugging, MuleSoft, Workato, customer onboarding, workflow automation, on-site, travel")
