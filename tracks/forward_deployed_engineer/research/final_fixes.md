@@ -155,3 +155,33 @@ Reaching 90% on average would take confirmed experience in one of these: executi
 |---|---:|---:|
 | MUST (21) | 17/21 = 80% | **21/21 = 100%** (adds startup/fast-paced, enterprise, product feedback/roadmap, ambiguity) |
 | SHOULD (16) | 15/16 = 93% | **16/16 = 100%** (adds travel/on-site) |
+
+# Round 5 — confirmed experience
+
+The candidate confirmed four more things: they presented to and communicated with executive and senior stakeholders; they mentored other engineers; they deployed containers on AWS ECS and EKS; and they deployed and operated ML models in production (MLOps). Only `forward_deployed_engineer.typ` was edited. No project or Projects section was added, no new numbers were introduced, and both titles ("Software Engineer"), employers, locations and dates are unchanged. `layout.typ` and `comm.typ` were not touched.
+
+## Edits
+- **Skills, Customer Delivery:** added "executive communication" and "mentoring". Removed "product feedback", "roadmap" and "end-to-end ownership" because the bullets still say "product feedback", "product roadmap" and "end to end".
+- **Skills, LLMs line:** relabeled "LLMs, ML & AI Agents" and added "machine learning (ML), MLOps, model deployment". Removed "agentic workflows" (still in the React Flow bullet) and "LLM evals" ("LLM evaluation" is still in a bullet).
+- **Skills, Cloud & Delivery:** added "AWS ECS, Amazon EKS" next to Kubernetes.
+- **Sperse:**
+  - Multi-agent bullet: "...across 40+ specialized agents deployed on AWS ECS and Amazon EKS."
+  - Ambiguity bullet: now "...owning work end to end, presenting to executive stakeholders, mentoring other engineers, and relaying enterprise customer product feedback to influence the product roadmap."
+  - Eval-gating bullet: now opens "Ran MLOps for AI agent deployments, gating each with trace-based LLM evaluation in GitHub Actions CI/CD..." The rest of the bullet is unchanged.
+- **Checks:** 1 US-letter page. The last text line sits at y = 755.3 pt and the margin begins at 756 pt, so the page is full. Every bullet is 2 lines or fewer and the source is ASCII only.
+
+## Re-score (judge's required lists, exact-phrase rule)
+
+| Posting | Round 4 | Round 5 | Newly matched |
+|---|---:|---:|---|
+| Databricks (17) | 14/17 = 82% | 15/17 = 88% | MLOps |
+| Eliza (10) | 9/10 = 90% | 10/10 = 100% | ML ("machine learning (ML)") |
+| Traversal (14) | 13/14 = 93% | 14/14 = 100% | ECS/EKS |
+| Ramp (5) | 5/5 = 100% | 5/5 = 100% | nothing |
+| Tennr (11) | 8/11 = 73% | 10/11 = 91% | executive communication, mentoring |
+| Baseten (10) | 8/10 = 80% | 8/10 = 80% | nothing |
+| **Average** | **86%** | **93%** | |
+
+**Still missing, and not claimed:** data structures and algorithms (Databricks), healthcare (Tennr), AI inference and training (Baseten).
+
+**Preferred lists:** Eliza preferred gains MLOps, and Traversal preferred keeps Kubernetes and gains communication ("executive communication").
