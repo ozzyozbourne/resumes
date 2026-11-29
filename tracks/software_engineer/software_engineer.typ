@@ -1,4 +1,4 @@
-#import "../../comm.typ": track, sk, work
+#import "../../comm.typ": *
 #show: track.with("Software Engineer", summary: [Software Engineer with 3+ years of professional software development building distributed systems, event-driven microservices, and full-stack applications in *Python*, *Java*, *TypeScript*, *Kafka*, *PostgreSQL*, *React*, and *AWS*.])
 
 == Technical Skills

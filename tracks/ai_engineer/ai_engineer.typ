@@ -1,4 +1,4 @@
-#import "../../comm.typ": track, sk, work
+#import "../../comm.typ": *
 #show: track.with("AI Engineer", summary: [AI Engineer with 3+ years of software engineering experience, building production large language model (LLM) applications, AI agents, RAG pipelines, and evals in Python and TypeScript, shipping AI features end-to-end with cross-functional teams.])
 
 == Technical Skills

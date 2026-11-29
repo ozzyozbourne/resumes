@@ -1,4 +1,4 @@
-#import "../../comm.typ": track, sk, work
+#import "../../comm.typ": *
 #show: track.with("GTM Engineer", summary: [GTM Engineer with 3+ years of software engineering experience building CRM automation, *Salesforce*, *HubSpot*, and *Clay* integrations, AI agents, and APIs in *Python* and *SQL* for a multi-tenant B2B SaaS CRM.])
 
 == Technical Skills
