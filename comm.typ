@@ -33,6 +33,23 @@
 #let cell_1x1(a0, a1) = { [ #a0 #h(1fr) #a1 ] }
 #let cell_2x2(a0, a1, b0, b1) = { [ #cell_1x1(a0, a1) \ #b0 #h(1fr) #b1 ] }
 #let edu(ins, loc, deg, dts, gpa: "") = { cell_2x2(strong(ins), loc, emph(if gpa!="" {deg+" (GPA - "+gpa+")"} else {deg}), emph(dts)) }
+#let education = [
+== Education
+#edu("Pace University", "New York City, NY", "Master of Science (MS) in Computer Science", "Jan 2024 - Dec 2025", gpa: "4.0/4.0")
+
+#edu("Dr. A.P.J. Abdul Kalam Technical University", "Noida, India", "Bachelor of Technology (B.Tech) in Computer Science", "Jul 2016 - Sep 2020")
+]
+#let track(role, body, summary: none) = {
+  show: comm.with(title: role + " Resume")
+  set text(hyphenate: false)
+  if summary != none {
+    [== Summary]
+    summary
+    parbreak()
+  }
+  education
+  body
+}
 #let work(title, loc, company, dts) = { cell_2x2(strong(title), loc, company, emph(dts)) }
 #let project(name, tech, url) = { cell_1x1( [*#name* | #emph(tech)], c(url, lt: "https://") )}
 #let cv_ending() = { [\ \ Sincerely, \ Osaid Khan] }
