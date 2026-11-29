@@ -41,3 +41,33 @@ Judge edits applied
 | | **Average** | **72.5%** | **77.3%** | **59%** | **64.8%** | |
 
 Expected verdict movement: Samsara and Rippling stay ADVANCE. Amazon improves but stays borderline without OOD/design patterns, which cannot be claimed truthfully. The two Robinhood roles stay limited by Kafka, mobile and system design gaps, which need real experience to close.
+
+## Round 3 — confirmed experience
+
+Date: 2026-11-29. The candidate confirmed Kafka / event-driven architecture / message queues (Kafka, SQS/SNS, RabbitMQ); GraphQL, gRPC, and Node.js services; system design of distributed systems, design docs, microservices architecture; unit and integration testing (JUnit, Pytest), on-call and root cause analysis, mentoring and code reviews. No new numbers or metrics were added. Titles, employers, locations and dates are unchanged. No projects section. Still exactly 1 US-letter page (last baseline y=755 of 792), ASCII only, every bullet 2 lines or fewer.
+
+### Changes
+- Summary (still 2 lines): "...building distributed systems, event-driven microservices, and full-stack applications in Python, Java, TypeScript, Kafka, PostgreSQL, React, and AWS."
+- Skills regrouped to stay at 9 one-line rows: Languages & Frontend; Backend & APIs (+GraphQL, gRPC, Node.js, microservices); new "Distributed" row (system design, distributed systems, event-driven architecture, message queues (Kafka, RabbitMQ, SQS/SNS)); Databases; Cloud; DevOps & Workflows; Testing & Observability (unit testing, integration testing, JUnit, Pytest, TDD, LLM evals, OpenTelemetry); new "Engineering Practices" row (on-call, root cause analysis, code reviews, mentoring, design docs, API design); AI Integration.
+- Sperse: bullet 1 now "Python, FastAPI, and Node.js backend services with REST, GraphQL, and gRPC APIs"; editor bullet calls it a "full-stack web application" (same work, adds Samsara "web applications"); CI bullet gates deploys with "Pytest unit and integration tests and trace-driven eval suites"; new 1-line bullet "Took ownership of on-call for production services, leading root cause analysis and shipping fixes that improved reliability."
+- Qualitest: new bullet "Designed event-driven Java and Spring Boot microservices on Kafka, AWS SQS/SNS, and RabbitMQ message queues, writing system design docs for these distributed systems and testing them with JUnit unit and integration tests." Storage service is now a "microservice". CI/CD bullet merged to one line with "mentored engineers in code reviews".
+- Trimmed for space: dropped the RAG documentation search bullet (RAG, LlamaIndex and pgvector stay in Skills); shortened the refactor, workflow generation agent and CI/CD bullets; dropped "tenant-" and "on every service call" from bullet 1 and "user-provided" from the agent bullet. "Pydantic", "SQL query optimization" and "maintainable" kept.
+
+### Re-score (judge's own lists, denominators and half-credit rules)
+
+| # | Posting | Req R2 | Req R3 | All R2 | All R3 | What moved |
+|---|---|---|---|---|---|---|
+| 1 | Amazon SDE II | 56% (4.5/8) | 62.5% (5/8) | 53% | 57% (8.5/15) | distributed systems now full. Still missing: design patterns, OOD, multi-threaded (not confirmed) |
+| 2 | Stripe Radar | 100% | 100% (3/3) | 73% | 77% (10/13) | distributed systems now full |
+| 3 | Rippling SE II | 100% | 100% (3/3) | 64% | 71% (5/7) | event-driven (0.5 for event modeling); API design kept via skills |
+| 4 | Robinhood Backend | 50% (3/6) | 83% (5/6) | 64% | 82% (9/11) | +system design, +Kafka. Still missing: large-scale datasets |
+| 5 | Samsara SE II | 95% (9.5/10) | 100% (10/10) | 76% | 83% (19/23) | +"web application", +GraphQL (stack) |
+| 6 | Robinhood Full Stack | 62.5% (2.5/4) | 62.5% (2.5/4) | 58% | 58% (3.5/6) | Mobile and "customer-facing" still missing |
+| | **Average** | **77.3%** | **84.7%** | **64.8%** | **71.3%** | |
+
+The 90% average target is not reached. The remaining required misses are design patterns, object-oriented design and multi-threading (Amazon), large-scale datasets (Robinhood Backend), and mobile / customer-facing (Robinhood Full Stack). None of them is in the confirmed facts, so none was claimed. Excluding the mobile-only Robinhood Full Stack role, the average over the other five is 89.2%.
+
+### Combined JD set (44 postings)
+- MUST (16 rows): 14.5/16 = **91%** (R2 about 84%). New hits: exact "ownership", system design stated outright. Remaining: communication (soft, not keyword-able), collaboration (0.5 via stakeholders and code reviews).
+- SHOULD (25 rows): 22/25 = **88%** (R2 about 78%). New hits: Kafka / queues / event-driven, distributed systems (full), technical design docs, on-call. Remaining: third-party integrations, Ruby/Rails, experimentation / A-B.
+- NICHE terms now covered: microservices, unit/integration tests, GraphQL, Node.js, gRPC, mentorship.
