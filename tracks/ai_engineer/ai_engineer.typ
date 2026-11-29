@@ -1,30 +1,32 @@
 #import "../layout.typ": track, sk, work
-#show: track.with("AI Engineer")
+#show: track.with("AI Engineer", summary: [AI Engineer with 3+ years of software engineering experience, building production large language model (LLM) applications, AI agents, RAG pipelines, and evals in Python and TypeScript, shipping AI features end-to-end with cross-functional teams.])
 
 == Technical Skills
-#sk("Applied AI", "Large language models (LLMs), LLM evaluation, retrieval-augmented generation (RAG), tool calling, agent orchestration")
-#sk("Languages & APIs", "Python, SQL, TypeScript, Java, FastAPI, Pydantic, OpenAI API")
-#sk("Agent Frameworks", "LangGraph, LangChain, LlamaIndex, Model Context Protocol (MCP), FastMCP")
-#sk("Retrieval & Execution", "Embeddings, vector search, pgvector, PostgreSQL, Redis, Temporal")
-#sk("Delivery & AI Coding Tools", "OpenTelemetry, GitHub Actions, CI/CD, Docker, Claude Code, OpenAI Codex")
+#sk("Applied AI", "Generative AI (GenAI), LLMs, AI agents, RAG, LLM evaluation, LLM-as-judge, prompt engineering, guardrails, fine-tuning (LoRA), reinforcement learning (RLHF), DSPy, prompt caching, cost optimization, latency")
+#sk("Languages & APIs", "Python, TypeScript, Node.js, SQL, Java, FastAPI, Pydantic, REST APIs, gRPC, OpenAI API")
+#sk("Agent Frameworks & Observability", "LangGraph, LangChain, LlamaIndex, MCP, Langfuse, LangSmith, OpenTelemetry")
+#sk("Retrieval & Data", "Embeddings, vector databases (pgvector), PostgreSQL, Redis, SQLite, Temporal, Kafka, event-driven")
+#sk("Cloud, DevOps & Coding Agents", "AWS, Docker, Kubernetes, GitHub Actions, CI/CD, Claude Code, OpenAI Codex")
 
 == Professional Experience
-#work("Software Engineer (Applied AI)", "Phoenix, AZ", "Sperse", "Feb 2026 - Present")
-- Built a production *Python*, *FastAPI*, and *LangGraph* system that routed requests to 40+ specialized agents for a CRM serving 10,000+ users.
-- Built trace-based LLM evaluations with *OpenTelemetry* and gated deployments in *GitHub Actions*. Replayed production conversations across prompt and model versions to check tool-call accuracy, latency, and unsafe behavior.
-- Built a *LlamaIndex* RAG pipeline that indexed product documentation with *OpenAI embeddings* and *pgvector*, grounding CRM answers and generating runnable REST API examples.
-- Exposed 160+ actions over a multi-tenant backend using *FastMCP*. Validated tool inputs with *Pydantic* schemas and traced execution to diagnose failed calls.
-- Enforced tenant-aware access by propagating *JWT*, tenant, and role context through agent calls and into backend actions.
-- Regrouped 500+ backend operations into typed dispatchers, replacing 60+ per-agent REST tools and loading task-specific tool context on demand.
-- Screened inputs for prompt injection with regex checks and *Lakera Guard*. Used *SQLite* checkpoints to carry state across turns.
-- Built a workflow-generation agent that converted user-provided Markdown into executable CRM automation and cut workflow onboarding time by 50%.
-- Shipped a *React Flow* and *TypeScript* editor that allowed users to configure, launch, and manage multi-agent workflows.
-- Made long-running agent workflows resumable with *Temporal* and surfaced live execution progress through *Redis* in the workflow editor.
-- Used *Claude Code* as a coding agent. Built a Bitbucket MCP integration for *OpenAI Codex* that triaged #box[25–30] pull requests per week, saving reviewers several hours of manual work.
+#work("Software Engineer", "Phoenix, AZ", "Sperse", "Feb 2026 - Present")
+- Built a production multi-agent CRM platform for 10,000+ users with *Python*, *FastAPI*, *LangGraph*, and *Langfuse*, where an agent harness routes requests to 40+ AI agents, with *SQLite* checkpoints for multi-turn state.
+- Built trace-based LLM evals with *OpenTelemetry* that replay production traffic as prompt and model experiments, scoring tool-call accuracy and latency, monitoring unsafe agent behavior, and gating *GitHub Actions* deploys.
+- Partnered cross-functionally with product, design, and business stakeholders to scope and ship customer-facing AI features.
+- Cut LLM token cost and latency with prompt caching, response caching, and per-task model selection.
+- Improved tool-selection accuracy by 90% with dynamic tool routing over 500+ backend operations in typed dispatchers.
+- Built a *LlamaIndex* RAG pipeline on *OpenAI embeddings* and *pgvector*, grounding CRM answers in product docs.
+- Delivered a test-first Model Context Protocol (MCP) server with *FastMCP* exposing 160+ LLM-callable tools over a .NET backend, validating tool arguments as structured output with *Pydantic* and tracing runs to debug failed tool calls.
+- Enforced role-based access control by propagating *JWT*, tenant, and role context through every agent and backend call, and added two-stage input guardrails against prompt injection and jailbreaks with regex checks and *Lakera Guard*.
+- Built event-driven AI services with *Kafka*, *gRPC*, and *Node.js*, streaming agent events to backend services.
+- Built a workflow-generation agent that turns Markdown docs into executable CRM workflows, cutting onboarding by 50%.
+- Shipped a full-stack *React Flow* and *TypeScript* editor for launching agentic workflows, with *Temporal* for reliable, resumable execution, *Redis* for live progress, and *Slack* and *Microsoft Teams* integrations.
 
-#work("Software Engineer (Backend & Data)", "Noida, India", "Qualitest", "Feb 2021 - Dec 2023")
-- Orchestrated long-running jobs with *AWS Step Functions*, reducing *Lambda* timeouts and improving error recovery across 100K+ weekly executions.
-- Tuned *PostgreSQL* reporting queries with window functions, materialized views, and indexes to lower retrieval latency.
-- Exposed the optimized query results in interactive *React* views that let business stakeholders explore reporting data.
-- Built *Jenkins* and *GitHub Actions* CI/CD pipelines that reduced manual steps during software releases.
-- Built a *Java* and *Spring Boot* file service with expiring signed URLs across *AWS S3*, *Google Cloud Storage*, and *MinIO*.
+#work("AI Researcher", "New York City, NY", "Pace Artificial Intelligence Lab", "Sep 2025 - Dec 2025")
+- Built agent-evaluation pipelines that ensemble LLM judges (LLM-as-judge) and reward models to rank multi-step agent runs, then used top-scoring *LangGraph* traces to tune prompts, increasing tool-call success by 50%.
+- Fine-tuned *Qwen3-8B* (*Unsloth*, *LoRA*) to internalize tool schemas, using 70% fewer prompt tokens at equal accuracy, and ran RL fine-tuning (RLHF) and *DSPy* prompt optimization.
+
+#work("Software Engineer", "Noida, India", "Qualitest", "Feb 2021 - Dec 2023")
+- Orchestrated 100K+ weekly jobs on *AWS Step Functions*, cutting *Lambda* timeouts and improving error recovery.
+- Designed a cloud-agnostic *Python* storage microservice on *PostgreSQL* and *Redis* for *S3*, *GCS*, and *MinIO*.
+- Cut *PostgreSQL* query latency and improved scalability with window functions, materialized views, and indexes.
