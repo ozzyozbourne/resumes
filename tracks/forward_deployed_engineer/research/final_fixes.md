@@ -110,3 +110,48 @@ The candidate confirmed five things the resume had left out: customer demos and 
 
 - MUST still missing: startup/fast-paced, enterprise, product feedback/roadmap, ambiguity.
 - SHOULD still missing: travel/on-site.
+
+# Round 4 — confirmed experience
+
+The candidate confirmed six more things: Sperse is a fast-paced startup; they thrived in ambiguity and owned work end to end; they worked with enterprise customers; they relayed customer feedback to the product team and influenced the roadmap; they traveled to work on-site with customers; and they built MuleSoft and Workato integrations. Only `forward_deployed_engineer.typ` was edited. No project or Projects section was added, no new numbers were introduced, and both titles, employers, locations and dates are unchanged.
+
+## Edits
+- **Summary:** now reads "...3+ years of customer-facing delivery and communication with enterprise customers, building production LLM applications, AI agents, multi-agent systems, and API integrations." "POCs" stays in the skills and the Qualitest bullet.
+- **Skills, Customer Delivery:** technical demos, requirements gathering, proofs of concept (POCs), on-call, debugging, MuleSoft, Workato, customer onboarding, workflow automation, product feedback, roadmap, on-site, travel, end-to-end ownership. Removed "discovery", "prototypes", "webhooks", "API integrations", "production support" and "root cause analysis" from this line because each still appears in a bullet or in the summary.
+- **Sperse:**
+  - The integrations bullet now opens "Joined enterprise customer calls..." and adds MuleSoft and Workato. It is still 2 lines.
+  - New bullet: "Thrived in ambiguity at a fast-paced startup, owning work end to end and relaying enterprise customer product feedback to the product team to influence the product roadmap."
+  - The production support/on-call bullet was dropped. On-call and debugging moved to the skills, root cause analysis and production support stay in the Qualitest bullet, and the MCP bullet now says "tracing to debug failed calls".
+  - The onboarding bullet was shortened to 1 line: "...LLM agent that turns Markdown workflow requirements into ready-to-run code." It keeps the 50%.
+- **Qualitest:** the client bullet now opens "Traveled on-site to partner with client stakeholders...".
+- **Checks:** 1 US-letter page. The last text line sits at y = 755.3 pt and the margin begins at 756 pt, so the page is full. Every bullet is 2 lines or fewer, the source is ASCII only (no en dashes), and both titles are still "Software Engineer".
+
+## Re-score (judge's required lists, exact-phrase rule)
+
+| Posting | Round 3 | Round 4 | Newly matched |
+|---|---:|---:|---|
+| Databricks (17) | 14/17 = 82% | 14/17 = 82% | nothing |
+| Eliza (10) | 9/10 = 90% | 9/10 = 90% | nothing |
+| Traversal (14) | 12/14 = 86% | 13/14 = 93% | startup |
+| Ramp (5) | 4/5 = 80% | 5/5 = 100% | fast-paced |
+| Tennr (11) | 7/11 = 64% | 8/11 = 73% | enterprise customers |
+| Baseten (10) | 8/10 = 80% | 8/10 = 80% | nothing (debugging, tracing, root cause and on-call all still match) |
+| **Average** | **80%** | **86%** | |
+
+**Still missing, and not claimed:**
+- Databricks: data structures, algorithms, MLOps
+- Eliza: ML
+- Traversal: ECS/EKS
+- Tennr: executive communication, healthcare, mentoring
+- Baseten: AI inference, training
+
+**Preferred lists:** Tennr preferred rises from 1/6 to 3/6 (workflow automation, plus MuleSoft/Workato and startup).
+
+Reaching 90% on average would take confirmed experience in one of these: executive communication or mentoring (Tennr), ECS/EKS (Traversal), or ML/MLOps.
+
+## Combined JD set (n = 39), `fde_r2/cov2.py` regexes
+
+| Tier | Round 3 | Round 4 |
+|---|---:|---:|
+| MUST (21) | 17/21 = 80% | **21/21 = 100%** (adds startup/fast-paced, enterprise, product feedback/roadmap, ambiguity) |
+| SHOULD (16) | 15/16 = 93% | **16/16 = 100%** (adds travel/on-site) |
