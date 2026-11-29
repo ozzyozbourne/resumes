@@ -72,3 +72,38 @@ The candidate confirmed hands-on experience at Sperse with Salesforce and HubSpo
 - **SHOULD:** 7 of 15 (47%): Apollo, n8n, Zapier, Make, sequencing, internal tools and Claude Code.
 
 **The 80% target was not reached** (75.5%). The remaining required misses are warehouse/dbt/Snowflake, A/B experiments, Next.js/Vercel, forecasting/territories/ABM, pagination/rate limits/auth and HubSpot custom objects/lists. None of them is in the confirmed facts, so they were not added. If the candidate confirms a few of them (for example HubSpot custom objects and lists, API pagination and rate limits, or data dedupe/hygiene during CRM syncs), they would add roughly 3 to 5 points.
+
+## Round 4 — confirmed experience
+
+The candidate confirmed Snowflake, dbt, Fivetran and reverse ETL; A/B tests and experiments; Next.js and Vercel; HubSpot custom objects and lists; API pagination, rate limits and OAuth; CRM data hygiene and deduplication; intent signals; forecasting, territories and ABM; Outreach; and product usage data feeding the GTM stack. All of it sits under Sperse. No new numbers were added.
+
+### Edits
+- **Salesforce/HubSpot bullet:** now names HubSpot custom objects, properties and lists, OAuth REST APIs, pagination and rate limits. Dropped "contact and deal" and "so sales and RevOps shared one source of truth".
+- **Clay/Apollo bullet:** adds intent signals, plus dedupe of CRM records during syncs for data hygiene. This replaces "so qualified leads reached the right sales reps without manual triage".
+- **Outbound bullet:** adds Outreach and A/B tests on sequences, and keeps pipeline generation and revenue metrics.
+- **New data bullet:** product usage data and intent signals are modeled in a Snowflake data warehouse with dbt, then synced through Fivetran and reverse ETL into Salesforce and HubSpot for scoring, territories, forecasting and ABM.
+- **New 1-line bullet:** internal GTM tools built with Next.js on Vercel, instrumenting product usage data for sales and the GTM stack.
+- **Skills:**
+  - GTM Engineering adds Outreach, intent signals, A/B testing, ABM, territories, forecasting, data hygiene and dedupe. "outbound sequences" and "pipeline metrics" were dropped, since both are covered in the bullets.
+  - Automation adds OAuth, API auth, pagination and rate limits.
+  - Languages adds Next.js.
+  - Data & DevOps adds Snowflake, dbt, Fivetran, reverse ETL, data warehouse, data modeling and Vercel.
+- **Cut to make room** (least GTM-relevant): the FastMCP 160+ actions / Pydantic / OpenTelemetry bullet, and the typed-dispatchers bullet (500+ ops, 60+ tools, 90%). FastMCP, MCP and OpenTelemetry remain in Skills.
+- **Unchanged:** titles ("Software Engineer" x2), employers, locations, dates, layout.typ and comm.typ.
+- **Page check:** 1 page, last line at y=755.3pt of 756pt. Every bullet is 2 lines or fewer, and the source is ASCII only with no en dashes.
+
+### Re-score (judge's required lists, whole-word match on pdftotext)
+
+| Posting | Round 3 | Round 4 | Still missing |
+|---|---|---|---|
+| Baseten (14) | 93% | 14 = 100% | none |
+| Sierra (26) | 77% | 23 = 88% | async, database schema, incidents/logs |
+| Perplexity MTS (19) | 68% | 18 = 95% | Eppo |
+| LlamaIndex (23) | 78% | 23 = 100% | none |
+| Braintrust (18) | 61% | 18 = 100% | none |
+| Pigment (17) | 76% | 14 = 82% | human-in-the-loop, ROI, copilots |
+| **Average** | **75.5%** | **94.3%** | |
+
+**Combined JD set.**
+- **MUST:** all 27 terms in the recount, 100%. Signals, data hygiene/dedupe and "GTM stack" are now present.
+- **SHOULD:** 22 of 26, 85%. Still missing: lifecycle, Marketing Ops, personalization, attribution. None of these was confirmed.
