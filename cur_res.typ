@@ -9,7 +9,7 @@
 #sk("Others",                "Git, CI/CD, Docker, Kubernetes, Google ADK, OpenAI Agents SDK, LlamaIndex, Claude Code")
 
 == Professional Experience
-#work("Software Engineer", "Phoenix, AZ", "Sperse",  "Feb 2026 - Present")
+#sperse_job
 - Built a *multi-agent* CRM platform using *Python*, *LangGraph*, *LangChain* and *FastAPI*, serving 10,000+ users by routing requests across 40+ specialized sub-agents with secure access control
 - Built a *React* *Flow* and *TypeScript* based visual workflow platform that helped users create, run and manage agentic swarms, using *Temporal* for durable and resumable execution
 - Built an agentic code review pipeline integrating *OpenAI Codex* with a custom Bitbucket MCP server, automating daily PR triage across 25–30 PRs/week and reducing manual reviewer load by several hours
@@ -18,7 +18,7 @@
 - Built GitHub Actions *CI/CD* pipelines for AI-agent deployments, running OpenTelemetry trace-based evals to improve release quality and flag latency, accuracy and safety issues before production
 - Built *LlamaIndex*-powered *RAG* agents using OpenAI embeddings and *Pgvector* to answer product questions and generate ready-to-run *REST* API examples
 
-#work("Software Engineer", "Noida, India", "Qualitest", "Feb 2021 - Dec 2023")
+#qualitest_job
 - Designed a cloud-agnostic Storage Service in *Java* and *Springboot* with *PostgreSQL* and *Redis* that handles file uploads, downloads, and deletions across *Google Cloud Storage*, *S3*, and *MinIO* via expiring signed URLs.
 - Reduced query latency and improved scalability by optimizing *PostgreSQL* with window functions, materialized views, and indexes, then exposed the data via interactive *React* visualizations for business stakeholders.
 - Orchestrated long-running jobs with *AWS Step Functions*, reducing *AWS Lambda* timeouts and improving error recovery across *100K+* weekly executions

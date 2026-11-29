@@ -9,7 +9,7 @@
 #sk("Data & DevOps", "Snowflake, dbt, Fivetran, reverse ETL, data warehouse, data modeling, PostgreSQL, pgvector, Redis, AWS Lambda, AWS S3, GitHub Actions, Jenkins, Docker, Vercel, OpenTelemetry")
 
 == Professional Experience
-#work("Software Engineer", "Phoenix, AZ", "Sperse", "Feb 2026 - Present")
+#sperse_job
 - Cut CRM workflow onboarding time by 50% by building an LLM agent that turned user-provided Markdown instructions into ready-to-run CRM automation code.
 - Integrated the CRM with *Salesforce* and *HubSpot* custom objects, properties, and lists through OAuth REST APIs and webhooks, handling pagination and rate limits and mapping pipeline stages across both data models.
 - Built data enrichment workflows on *Clay* and *Apollo* APIs with intent signals that fed lead scoring and lead routing, deduplicating CRM records during syncs to enforce data hygiene.
@@ -21,7 +21,7 @@
 - Ran long-running CRM automations as durable *Temporal* workflows with error recovery, streamed live run status to the workflow dashboard through *Redis*, and added *Slack* and *Microsoft Teams* monitoring for active runs.
 - Gated agent releases in *GitHub Actions* with LLM evaluations that replayed production conversations across prompt and model versions to measure latency, tool-call accuracy, and unsafe behavior.
 
-#work("Software Engineer", "Noida, India", "Qualitest", "Feb 2021 - Dec 2023")
+#qualitest_job
 - Cut reporting query latency by tuning *PostgreSQL* *SQL* with window functions, materialized views, and indexes.
 - Built interactive *JavaScript* data visualizations with *React* and *D3.js* on the optimized queries so business stakeholders could explore reporting data directly.
 - Built end-to-end *Jenkins* and *GitHub Actions* CI/CD pipelines that reduced manual deployment steps.

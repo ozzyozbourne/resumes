@@ -15,7 +15,7 @@
 #sk("AI Integration", "LLMs, AI agents, RAG, MCP, FastMCP, LlamaIndex, Claude Code, OpenAI Codex")
 
 == Professional Experience
-#work("Software Engineer", "Phoenix, AZ", "Sperse", "Feb 2026 - Present")
+#sperse_job
 - Built *Python*, *FastAPI*, and *Node.js* backend services with REST, *GraphQL*, and *gRPC* APIs for a customer-facing multi-tenant CRM serving 10,000+ users, enforcing *JWT* authentication and role-based access control.
 - Built a full-stack web application end to end in *React*, *TypeScript*, and *React Flow* to configure and launch workflow automations, running them on *Temporal* so interrupted runs resume and streaming real-time progress via *Redis*.
 - Refactored 500+ backend operations into a maintainable typed dispatch architecture, replacing 60+ REST API wrappers.
@@ -26,7 +26,7 @@
 - Built an agentic code review pipeline on *OpenAI Codex* and a Bitbucket MCP server, triaging 25 to 30 PRs a week.
 - Built third-party integrations with *Salesforce* and *HubSpot* APIs and webhooks, *React Native* mobile and *Ruby on Rails* features, and A/B experiments; led customer demos and calls.
 
-#work("Software Engineer", "Noida, India", "Qualitest", "Feb 2021 - Dec 2023")
+#qualitest_job
 - Designed event-driven, multithreaded *Java* and *Spring Boot* microservices on *Kafka*, *SQS/SNS*, and *RabbitMQ* with concurrency control, writing system design docs and *JUnit* unit and integration tests.
 - Designed a cloud-agnostic *Java* and *Spring Boot* storage microservice using object-oriented design and design patterns, putting *AWS S3*, *GCS*, and *MinIO* behind one signed-URL interface backed by *PostgreSQL* and *Redis*.
 - Orchestrated distributed jobs on *AWS Step Functions*, cutting *Lambda* timeouts across 100K+ weekly executions.

@@ -9,7 +9,7 @@
 #sk("Cloud & Delivery", "AWS (EC2, S3, Lambda, Step Functions, API Gateway, CloudWatch), AWS ECS, Amazon EKS, GCP (Cloud Storage), Docker, Kubernetes, Git, GitHub Actions, Jenkins, CI/CD, OpenTelemetry")
 
 == Professional Experience
-#work("Software Engineer", "Phoenix, AZ", "Sperse", "Feb 2026 - Present")
+#sperse_job
 - Built and deployed a production multi-agent system for a multi-tenant SaaS CRM serving 10,000+ users, using *Python*, *FastAPI*, and *LangGraph* to route requests across 40+ specialized agents deployed on *AWS ECS* and *Amazon EKS*.
 - Joined enterprise customer calls for technical demos and onboarding, gathering stakeholder requirements and delivering integrations end to end with *Salesforce*, *HubSpot*, webhooks, *n8n*, *Zapier*, *Make*, *MuleSoft*, and *Workato*.
 - Thrived in ambiguity at a fast-paced startup, owning work end to end, presenting to executive stakeholders, mentoring other engineers, and relaying enterprise customer product feedback to influence the product roadmap.
@@ -20,7 +20,7 @@
 - Secured agent requests with tenant-aware access control, propagating *JWT*, tenant, and role context through every agent and backend call, and screened inputs for prompt injection with regex checks and *Lakera Guard*.
 - Shipped a self-service *React Flow* and *TypeScript* platform where users create and run agentic workflows on *Temporal*, with live progress over *Redis* and run monitoring in *Slack* and *Microsoft Teams*.
 
-#work("Software Engineer", "Noida, India", "Qualitest", "Feb 2021 - Dec 2023")
+#qualitest_job
 - Designed the technical architecture of a cloud-agnostic *Python* storage service on *PostgreSQL* and *Redis* that handled uploads, downloads, and deletions across *AWS S3*, *Google Cloud Storage*, and *MinIO* via expiring signed URLs.
 - Traveled on-site to partner with client stakeholders on discovery and requirements gathering, ran technical demos, built POCs and prototypes for solution design, and provided production support with root cause analysis.
 - Orchestrated 100K+ weekly long-running job runs with *AWS Step Functions*, cutting *AWS Lambda* timeouts.

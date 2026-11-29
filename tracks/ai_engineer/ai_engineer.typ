@@ -9,7 +9,7 @@
 #sk("Cloud, DevOps & Coding Agents", "AWS, Docker, Kubernetes, GitHub Actions, CI/CD, Claude Code, OpenAI Codex")
 
 == Professional Experience
-#work("Software Engineer", "Phoenix, AZ", "Sperse", "Feb 2026 - Present")
+#sperse_job
 - Built a production multi-agent CRM platform for 10,000+ users with *Python*, *FastAPI*, *LangGraph*, and *Langfuse*, where an agent harness routes requests to 40+ AI agents, with *SQLite* checkpoints for multi-turn state.
 - Built trace-based LLM evals with *OpenTelemetry* that replay production traffic as prompt and model experiments, scoring tool-call accuracy and latency, monitoring unsafe agent behavior, and gating *GitHub Actions* deploys.
 - Partnered cross-functionally with product, design, and business stakeholders to scope and ship customer-facing AI features.
@@ -26,7 +26,7 @@
 - Built agent-evaluation pipelines that ensemble LLM judges (LLM-as-judge) and reward models to rank multi-step agent runs, then used top-scoring *LangGraph* traces to tune prompts, increasing tool-call success by 50%.
 - Fine-tuned *Qwen3-8B* (*Unsloth*, *LoRA*) to internalize tool schemas, using 70% fewer prompt tokens at equal accuracy, and ran RL fine-tuning (RLHF) and *DSPy* prompt optimization.
 
-#work("Software Engineer", "Noida, India", "Qualitest", "Feb 2021 - Dec 2023")
+#qualitest_job
 - Orchestrated 100K+ weekly jobs on *AWS Step Functions*, cutting *Lambda* timeouts and improving error recovery.
 - Designed a cloud-agnostic *Python* storage microservice on *PostgreSQL* and *Redis* for *S3*, *GCS*, and *MinIO*.
 - Cut *PostgreSQL* query latency and improved scalability with window functions, materialized views, and indexes.
