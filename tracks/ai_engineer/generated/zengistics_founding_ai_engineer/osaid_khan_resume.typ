@@ -4,7 +4,7 @@
 #set text(hyphenate: false)
 
 == Summary
-Full-stack AI engineer with 3+ years in software engineering, building production AI agents and large language model (LLM) applications end to end with Python, TypeScript, and React.
+AI engineer with 3+ years in software engineering, building production AI agents and large language model (LLM) applications end to end with Python, TypeScript, and React.
 
 == Professional Experience
 #sperse_job(title: "AI Engineer")
