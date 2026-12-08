@@ -1,10 +1,14 @@
 #import "../../../../comm.typ": *
 
-#show: comm.with("khanosaid762@gmail.com", title: "Zengistics Founding AI Engineer Resume")
+#show: comm.with(
+  "khanosaid762@gmail.com",
+  title: "Zengistics Founding AI Engineer Resume",
+  m: (x: 0.5in, y: 0.38in),
+)
 #set text(hyphenate: false)
 
 == Summary
-AI engineer with 3+ years in software engineering, building production AI agents and large language model (LLM) applications end to end with Python, TypeScript, and React.
+AI Engineer with 3+ years of software engineering experience, building production LLM applications, AI agents, RAG pipelines, and evals in Python and TypeScript, shipping AI features end-to-end with cross-functional teams.
 
 == Professional Experience
 #sperse_job(title: "AI Engineer")
@@ -21,10 +25,12 @@ AI engineer with 3+ years in software engineering, building production AI agents
 #work("AI Researcher", "New York City, NY", "Pace Artificial Intelligence Lab", "Sep 2025 - Dec 2025")
 - Built evaluation pipelines to score multi-step agent runs with LLM judges and reward models. Tuned prompts using top-ranked *LangGraph* traces, increasing tool-call success by 50%.
 - Fine-tuned *Qwen3-8B* with *LoRA* to learn tool schemas, using 70% fewer prompt tokens at equal accuracy.
+- Built a *LangGraph* agent workflow to optimize *CUDA* kernels through evolutionary search, using *NVIDIA Nsight* profiling to measure performance.
 
 #qualitest_job
 - Orchestrated 100K+ jobs per week with *AWS Step Functions*, cutting *Lambda* timeouts and improving error recovery.
 - Reduced *PostgreSQL* reporting query latency with *SQL* window functions, materialized views, and indexes. Built interactive *React* views for business stakeholders to explore the results.
+- Gathered requirements on-site with client stakeholders, built prototypes for solution design, and ran technical demos.
 
 == Technical Skills
 #sk("Applied AI", "LLMs, AI agents, LLM tool use, MCP, LLM evaluations, guardrails, RAG")
